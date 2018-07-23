@@ -9,3 +9,6 @@ At **[Triangle](https://triangle.mx)** we decided to build **Carbon** to help us
 * [[Using Carbon Components]]
 * [[Building Carbon Components]]
 * [[Components]]
+
+## Built with Carbon
+* **[Triangle](https://triangle.mx/)**
