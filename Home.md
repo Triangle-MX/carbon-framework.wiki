@@ -4,7 +4,8 @@ At **[Triangle](https://triangle.mx)** we decided to build **Carbon** to help us
 
 **Carbon** works best when implemented with **Bootstrap 4.1**. Bootstrap is not fully required, but some components were built with Bootstrap in mind, and may not actually work without it.
 
-## Getting Started
+## Quick Guides
 * [[Installation]]
-* Using Carbon Components
-* Building Carbon Components
+* [[Using Carbon Components]]
+* [[Building Carbon Components]]
+* [[Components]]
